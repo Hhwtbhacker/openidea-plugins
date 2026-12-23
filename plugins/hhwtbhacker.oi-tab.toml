@@ -1,6 +1,6 @@
 repository = "https://github.com/Hhwtbhacker/openidea-oi-tab"
 
 [[versions]]
-version = "1.0.0"
-package = "https://github.com/Hhwtbhacker/openidea-oi-tab/releases/download/v1.0.0/hhwtbhacker.oi-tab-1.0.0.oiplugin"
-sha256 = "4582d6d28b184ebca1fc10758ac0ba1b1ac2a03eefdacbe37216e3ee207f0f26"
+version = "1.1.0"
+package = "https://github.com/Hhwtbhacker/openidea-oi-tab/releases/download/v1.1.0/hhwtbhacker.oi-tab-1.1.0.oiplugin"
+sha256 = "575cc26d433f81af152b875cb44542dfff84b4616c9ad3d50b9e54c84f10edcc"
